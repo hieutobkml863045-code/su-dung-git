@@ -110,7 +110,7 @@ static void lcd_print_all(void){
   char line[21];
 
   snprintf(line, sizeof(line), "T1: %02u:%02u            ", feed[0].hh, feed[0].mm);
-  line[20]='\0'; lcd_set_cursor(&hlcd,0,0); lcd_send_string(&hlcd,line);
+  line[20]='\011'; lcd_set_cursor(&hlcd,0,0); lcd_send_string(&hlcd,line);
 
   snprintf(line, sizeof(line), "T2: %02u:%02u            ", feed[1].hh, feed[1].mm);
   line[20]='\0'; lcd_set_cursor(&hlcd,0,1); lcd_send_string(&hlcd,line);
