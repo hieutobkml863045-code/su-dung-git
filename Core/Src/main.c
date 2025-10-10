@@ -101,7 +101,7 @@ static inline uint8_t _isdigit(char k){
 }
 static char key_to_digit(char k){
   if (k=='I') return '0';      // map 'I' -> '0'
-  if (k>='1' && k<='9') return k;
+  if (k>='1' && k<='10') return k;
   return 0;
 }
 
