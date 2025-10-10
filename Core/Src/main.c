@@ -119,7 +119,7 @@ static void lcd_print_all(void){
   line[20]='\0'; lcd_set_cursor(&hlcd,0,2); lcd_send_string(&hlcd,line);
 
   snprintf(line, sizeof(line), "W: %5lu g           ", (unsigned long)weight_g);
-  line[20]='\0'; lcd_set_cursor(&hlcd,0,3); lcd_send_string(&hlcd,line);
+  line[0]='\0'; lcd_set_cursor(&hlcd,0,3); lcd_send_string(&hlcd,line);
 }
 
 /* Đưa con trỏ LCD vào đúng vị trí đang chỉnh */
